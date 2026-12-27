@@ -1,0 +1,56 @@
+[
+  {
+    "original": "practicle_1st.xlsx",
+    "path": "excel/01-student-data-cleaning.xlsx",
+    "sha": "a116dd107480dd0bf842ce2901c87f64af37f921",
+    "bytes": 21045
+  },
+  {
+    "original": "practicle2.xlsx",
+    "path": "excel/02-sales-table-preparation.xlsx",
+    "sha": "2badf5ee4815ea69a7f65e61b583fcf946be8352",
+    "bytes": 17250
+  },
+  {
+    "original": "practicle 3rd.xlsx",
+    "path": "excel/03-city-sales-orders.xlsx",
+    "sha": "ee00fde13e1674772476046e2c1803baace90a5d",
+    "bytes": 190412
+  },
+  {
+    "original": "practicle 6th.xlsx",
+    "path": "excel/06-monthly-sales-profit.xlsx",
+    "sha": "46464f3844823f3ea891f4d8a02a13e04ab13e58",
+    "bytes": 34151
+  },
+  {
+    "original": "practicle 7.xlsx",
+    "path": "excel/07-sales-project-and-target-analysis.xlsx",
+    "sha": "aa090b0cfaeadb28535e302d2d42e71f32da3fbd",
+    "bytes": 138264
+  },
+  {
+    "original": "practicle 8.xlsx",
+    "path": "excel/08-regression-what-if-analysis.xlsx",
+    "sha": "755390f75362a607caa80c166b7079613e69ecfb",
+    "bytes": 52381
+  },
+  {
+    "original": "practicle 4.pbix",
+    "path": "power-bi/04-report-setup.pbix",
+    "sha": "d71662a85e7cd0789841dd6e3408c3060736cbee",
+    "bytes": 58918
+  },
+  {
+    "original": "practicle_5.pbix",
+    "path": "power-bi/05-report-visualizations.pbix",
+    "sha": "998489e875bc59c96377fc176cecfa97e09ccf39",
+    "bytes": 58027
+  },
+  {
+    "original": "Tableau practicle 9 - 10.twb",
+    "path": "tableau/09-10-sales-regression-original.twb",
+    "sha": "36d65171de426b378563d9c510a17653a951637b",
+    "bytes": 155741
+  }
+]
